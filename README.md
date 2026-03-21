@@ -45,7 +45,6 @@ Datasets are distributed as **GeoPackage (.gpkg)** files containing:
 
 Sub-national boundaries are preserved in their original, year-specific form. This approach retains meaningful spatial variation and avoids the information loss inherent in lowest-common-denominator boundary harmonization.
 
-Where applicable, demographic data can be linked to the Global Human Settlement Layer (GHSL) built-up land rasters (100 m resolution, 1975-present) to identify within-administrative-unit settlement patterns.
 
 ## Known Data Quality Considerations
 

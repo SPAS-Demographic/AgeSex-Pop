@@ -1,6 +1,6 @@
 # SPAS: Sub-National Population by Age and Sex
 
-A public-domain collection of sub-national age and sex distributions for low- and middle-income countries, compiled from multiple international demographic data programs.
+A public-domain collection of sub-national age and sex distributions, compiled from multiple international demographic data programs.
 
 ## Overview
 

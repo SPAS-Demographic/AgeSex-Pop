@@ -4,7 +4,7 @@ A public-domain collection of sub-national age and sex distributions, compiled f
 
 ## Overview
 
-This repository contains vector layers with population age-sex structure at sub-national administrative levels. The collection spans over 1,000 individual datasets from the 1960s to the present, covering countries across Africa, the Americas, Asia, Europe, and Oceania.
+This repository contains vector layers with population age-sex structure at sub-national administrative levels. The collection spans over 1,800 individual datasets from the 1970s to the present, covering countries across Africa, the Americas, Asia, Europe, and Oceania.
 
 Each dataset pairs demographic tabulations of age and sex with sub-national boundary files, enabling spatially explicit analysis of population composition at fine geographic scales.
 

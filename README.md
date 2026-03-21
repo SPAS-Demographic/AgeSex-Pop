@@ -58,11 +58,11 @@ These patterns are documented in detail in Montgomery et al. (2025).
 
 ## Citation
 
-<!-- TODO: Add preferred citation when finalized -->
-
 If you use this collection, please cite:
 
-> Montgomery, M.R., Agu, E., Balk, D., Carioli, A., & Leyk, S. (2025). Sub-National Age and Sex Distributions: New Data and Methods. Presented at the Population Association of America Annual Meeting.
+> Montgomery, M.R., Agu, E.J., Balk, D., Carioli, A., Leyk, S., Noi, E., Zhu, T.P., and Martinez, J.F. (2026). Subnational Population and Administrative Spatial (SPAS) Data Collection.
+
+Users are recommended to refer to the specific country-year-collection GeoPackage used in their work <!-- TODO: add example filename --> and include the date of download.
 
 ## Related Projects
 

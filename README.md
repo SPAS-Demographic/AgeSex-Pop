@@ -8,6 +8,7 @@ This repository contains vector layers (GeoPackages) with population age-sex str
 
 Each dataset pairs demographic tabulations of age and sex with sub-national boundary files, enabling spatially explicit analysis of population composition at fine geographic scales.
 
+<!--
 ## Data Sources
 
 The collection draws on four principal categories of data:
@@ -19,7 +20,6 @@ Household survey micro-data with age and sex from household rosters. Over 350 su
 Random samples of census micro-data, curated by the Minnesota Population Center. Over 300 datasets from the 1960s to 2020, with linked sub-national boundary files (harmonized and un-harmonized versions). Covers countries in Latin America, Asia, Africa, and Europe.
 
 ### Integrated Historical GIS (IHGIS)
-<!-- TODO: Expand when SPAS_Documentation_JRC_V1.docx is available -->
 Historical census tabulations with associated boundary files, providing additional temporal depth for selected countries.
 
 ### National Statistical Offices (NSO)
@@ -30,6 +30,7 @@ Tabulated age-sex data obtained directly from country statistical offices or via
 - **Multiple Indicator Cluster Surveys (MICS):** UNICEF-supported survey micro-data from 1999 to 2023, with boundary files from IPUMS-I collaboration or GADM.
 - **World Fertility Surveys (WFS):** Early survey micro-data (1974-1980) with matched sub-national boundaries.
 - **REDATAM:** Full census micro-data for Latin American countries.
+-->
 
 ## Data Format
 
@@ -82,6 +83,7 @@ Users are recommended to refer to the specific country-year-collection GeoPackag
 - Stefan Leyk (University of Colorado, Boulder)
 - Evgeny Noi (University of Bristol)
 - Juan F. Martinez (CIESIN, Columbia University)
+- Aleksander Berg (University of Colorado, Boulder)
 - Tsu P. Zhu (CUNY Institute for Demographic Research)
 
 ## License

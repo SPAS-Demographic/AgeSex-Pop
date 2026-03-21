@@ -416,3 +416,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Local-only folder (not synced with GitHub)
+local/
+articles/

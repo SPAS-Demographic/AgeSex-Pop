@@ -80,6 +80,7 @@ Users are recommended to refer to the specific country-year-collection GeoPackag
 - Deborah Balk (CUNY Institute for Demographic Research)
 - Alessandra Carioli (Joint Research Centre, European Commission)
 - Stefan Leyk (University of Colorado, Boulder)
+- Evgeny Noi (University of Bristol)
 - Juan F. Martinez (CIESIN, Columbia University)
 - Tsu P. Zhu (CUNY Institute for Demographic Research)
 

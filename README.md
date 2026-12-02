@@ -1,6 +1,6 @@
 # SPAS: Sub-National Population by Age and Sex
 
-A public-domain collection of sub-national age and sex distributions, compiled from multiple international demographic data programs.
+An openly available collection of sub-national age and sex distributions, compiled from multiple international demographic data programs.
 
 ## Overview
 
@@ -32,6 +32,14 @@ Tabulated age-sex data obtained directly from country statistical offices or via
 - **REDATAM:** Full census micro-data for Latin American countries.
 -->
 
+## Data Access
+
+The SPAS collection is published by the European Commission's Joint Research Centre (JRC) as **GHS-SPAS R2026**:
+
+- **JRC Data Catalogue:** https://data.jrc.ec.europa.eu/dataset/37cd23da-4a31-44c4-b574-512fea196d34
+- **data.europa.eu:** https://data.europa.eu/data/datasets/37cd23da-4a31-44c4-b574-512fea196d34?locale=en
+- **DOI:** [10.2905/JRC.BC91D70](https://doi.org/10.2905/JRC.BC91D70)
+
 ## Data Format
 
 Datasets are distributed as **GeoPackage (.gpkg)** files containing:
@@ -60,7 +68,7 @@ These patterns are documented in detail in Montgomery et al. (2025).
 
 If you use this collection, please cite:
 
-> Montgomery, M.R., Agu, E.J., Balk, D., Carioli, A., Leyk, S., Noi, E., Zhu, T.P., and Martinez, J.F. (2026). Subnational Population and Administrative Spatial (SPAS) Data Collection.
+> Montgomery, Mark R.; Agu, Emanuel J.; Carioli, Alessandra; Leyk, Stefan; Zhu, Tsu P.; Martinez, Juan F.; Berg, Aleksander; Balk, Deborah (2026): GHS-SPAS R2026 - Global Human Settlement Subnational Population by Age and Sex data Collection. European Commission, Joint Research Centre [Dataset]. doi: [10.2905/JRC.BC91D70](https://doi.org/10.2905/JRC.BC91D70)
 
 Users are recommended to refer to the specific country-year-collection GeoPackage used in their work <!-- TODO: add example filename --> and include the date of download.
 
